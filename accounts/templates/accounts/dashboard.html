@@ -1,0 +1,5 @@
+<h1>Student Dashboard</h1>
+<p>Welcome, {{ user.username }}.</p>
+<p>Student ID: {{ user.student_id|default:"Not added" }}</p>
+<p>Faculty: {{ user.faculty|default:"Not added" }}</p>
+<a href="{% url 'logout' %}">Log out</a>
